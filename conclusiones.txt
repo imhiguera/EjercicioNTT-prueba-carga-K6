@@ -1,0 +1,16 @@
+CONCLUSIONES DE LA PRUEBA DE CARGA – LOGIN API
+==============================================
+
+1. Se ejecutó la prueba de carga con 20 usuarios virtuales durante 30 segundos.
+2. El tiempo promedio de respuesta se mantuvo por debajo de 1.2 segundos.
+3. No se reportaron errores en las peticiones (tasa de error < 3%).
+4. La API respondió correctamente con códigos 200 y tokens válidos.
+5. Se cumplió el objetivo de alcanzar 20 TPS de manera estable.
+
+HALLAZGOS:
+- El endpoint de login presenta un desempeño consistente.
+- El tiempo de respuesta se degrada levemente después de 25 segundos, lo cual puede deberse al límite de concurrencia en el entorno del servidor.
+- Se recomienda realizar pruebas con 50 y 100 usuarios para determinar el punto de saturación.
+
+CONCLUSIÓN GENERAL:
+El servicio de login cumple con los criterios de desempeño establecidos (≤1.5s de respuesta y <3% de error).
